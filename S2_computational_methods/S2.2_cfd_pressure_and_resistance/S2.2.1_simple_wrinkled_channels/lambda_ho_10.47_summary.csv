@@ -1,0 +1,2 @@
+vtu_file,cell_edge_m,cell_face_area_m2,z_upstream,z_downstream,slab_length_L_m,n_cells_upstream,n_cells_downstream,A_slice_upstream_m2,avg_pressure_upstream,avg_pressure_downstream,avg_velocity_upstream,avg_velocity_downstream,v_bar_m_s,pressure_drop_Pa
+lambda_ho_10.47.vtu,7.5e-05,5.625e-09,0.024,0.029,0.005,450,450,2.53125e-06,7377.569336,7053.745117,0.5996976495,0.603258431,0.6014780402,323.8242188

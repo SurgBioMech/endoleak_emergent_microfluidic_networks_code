@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Internal working file (not part of the public repo)
+ZENODO_DATA_TO_UPLOAD.md
+
+# NOTE: the large CFD fields (the ~248 MB and ~464 MB .vtu) live on Zenodo and
+# are not in this tree. The small representative .vtu in S2.2.1 IS committed on
+# purpose, so .vtu is intentionally NOT ignored here.
